@@ -1,0 +1,68 @@
+/* Basic Reset */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Form Container */
+.form-container {
+    width: 500px;
+    margin: 20px auto;
+    padding: 40px;
+    background-color: white;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #2c5f4f;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+.form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    width: 48%;
+    padding: 12px;
+    border: none;
+    font-size: 16px;
+}
+
+.btn-primary {
+    background-color: #2c5f4f;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #e0e0e0;
+    color: black;
+}
+
+/* Form Links */
+.form-links {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+
+
