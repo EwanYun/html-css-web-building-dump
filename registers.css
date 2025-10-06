@@ -1,4 +1,3 @@
-/* Basic Reset */
 * {
     box-sizing: border-box;
 }
@@ -8,7 +7,6 @@ body {
     background-color: #f0f0f0;
 }
 
-/* Form Container */
 .form-container {
     width: 500px;
     margin: 20px auto;
@@ -16,7 +14,6 @@ body {
     background-color: white;
 }
 
-/* Form Groups */
 .form-group {
     margin-bottom: 20px;
 }
@@ -34,7 +31,6 @@ input {
     border: 1px solid #ccc;
 }
 
-/* Buttons */
 .form-actions {
     display: flex;
     gap: 10px;
@@ -57,7 +53,6 @@ button {
     color: black;
 }
 
-/* Form Links */
 .form-links {
     text-align: center;
     padding-top: 20px;
